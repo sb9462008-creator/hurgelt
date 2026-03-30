@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "mapbox-gl/dist/mapbox-gl.css";
+
+:root {
+  --font-space-grotesk: "Aptos", "Trebuchet MS", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-plex-mono: "Cascadia Mono", "Consolas", "SFMono-Regular", Menlo, Monaco, monospace;
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-plex-mono);
+  --surface: rgba(255, 255, 255, 0.76);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans), sans-serif;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.glass-panel {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+.eyebrow {
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgb(234 88 12);
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.85rem 1rem;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-field:focus {
+  border-color: rgb(249 115 22);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.14);
+}
+
+.primary-button {
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgb(234 88 12), rgb(15 23 42));
+  color: white;
+  padding: 0.85rem 1.3rem;
+  font-weight: 600;
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.secondary-button {
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: white;
+  padding: 0.85rem 1.3rem;
+  font-weight: 600;
+  color: rgb(15 23 42);
+}
+
+.mapboxgl-popup-content {
+  border-radius: 1rem;
+  padding: 0.75rem 0.9rem;
+  font-family: var(--font-sans), sans-serif;
+}
